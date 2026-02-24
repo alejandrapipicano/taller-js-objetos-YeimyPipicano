@@ -9,4 +9,4 @@ function mostrarDatos({ nombre: nombrePersona, edad: edadPersona }) {
 Edad: ${edadPersona}`;
 }
 
-console.log(mostrarDatos(persona));
+console.log(mostrarDatos(persona)); 
