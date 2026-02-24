@@ -8,4 +8,4 @@ function mostrarDatos({ nombre, profesion }) {
 y su profecion es ${profesion}`);
 }
 
-mostrarDatos(persona);
+mostrarDatos(persona); 
